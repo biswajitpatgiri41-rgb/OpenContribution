@@ -21,3 +21,7 @@ Use `git log --oneline --decorate` to review recent commits and their references
 ## 05. Compare file changes
 
 Use `git diff` for unstaged changes and `git diff --staged` for changes prepared for commit.
+
+## 06. Create a feature branch
+
+Use `git switch -c feature/example` to create and move to a new branch without changing the main branch.
