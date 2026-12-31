@@ -9,3 +9,7 @@ The working tree contains the files currently checked out. Use `git status` to s
 ## 02. Explain the staging area
 
 The staging area is the proposed snapshot for the next commit. Use `git add <file>` to stage a selected file.
+
+## 03. Practice a focused commit
+
+A focused commit groups one related change. Keep the message short and describe the purpose of the change.
