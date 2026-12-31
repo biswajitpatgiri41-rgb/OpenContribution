@@ -41,3 +41,7 @@ After reviewing a feature branch, merge it with `git merge feature/example` whil
 ## 10. Recognize merge conflicts
 
 A merge conflict occurs when Git cannot automatically combine competing edits. Resolve the marked sections, then stage the result.
+
+## 11. Undo an unstaged edit
+
+Use `git restore <file>` to discard unstaged edits to a tracked file. Check the diff before doing this.
