@@ -33,3 +33,7 @@ Use `git switch main` to return to the main branch after checking that local cha
 ## 08. Understand branch divergence
 
 Branches can point to different commits. Compare them with `git log main..feature/example --oneline`.
+
+## 09. Merge a completed branch
+
+After reviewing a feature branch, merge it with `git merge feature/example` while on the target branch.
