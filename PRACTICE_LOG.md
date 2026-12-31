@@ -65,3 +65,7 @@ Use `git show <commit>` to inspect the files and patch introduced by one commit.
 ## 16. Use remote tracking
 
 Use `git remote -v` to inspect configured remotes and `git fetch origin` to retrieve remote references.
+
+## 17. Synchronize with the remote
+
+Use `git pull --ff-only` when a fast-forward update is possible and you want to avoid an accidental merge commit.
