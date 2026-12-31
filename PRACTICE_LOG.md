@@ -53,3 +53,7 @@ Use `git restore --staged <file>` to remove a file from the staging area while k
 ## 13. Rename a tracked file
 
 Use `git mv old-name new-name` so the rename is recorded as a filesystem change for the next commit.
+
+## 14. Ignore generated files
+
+Add patterns such as `__pycache__/` and `.venv/` to `.gitignore` to keep generated files out of normal staging.
