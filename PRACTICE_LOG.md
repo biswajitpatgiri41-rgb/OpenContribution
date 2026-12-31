@@ -37,3 +37,7 @@ Branches can point to different commits. Compare them with `git log main..featur
 ## 09. Merge a completed branch
 
 After reviewing a feature branch, merge it with `git merge feature/example` while on the target branch.
+
+## 10. Recognize merge conflicts
+
+A merge conflict occurs when Git cannot automatically combine competing edits. Resolve the marked sections, then stage the result.
