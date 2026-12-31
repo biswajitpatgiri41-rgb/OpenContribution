@@ -73,3 +73,7 @@ Use `git pull --ff-only` when a fast-forward update is possible and you want to 
 ## 18. Publish local commits
 
 Use `git push -u origin <branch>` to publish a branch and set its upstream tracking reference.
+
+## 19. Open a pull request
+
+A pull request proposes merging one branch into another and provides a place for review and discussion.
