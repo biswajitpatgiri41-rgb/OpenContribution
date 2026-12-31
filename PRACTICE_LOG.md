@@ -57,3 +57,7 @@ Use `git mv old-name new-name` so the rename is recorded as a filesystem change 
 ## 14. Ignore generated files
 
 Add patterns such as `__pycache__/` and `.venv/` to `.gitignore` to keep generated files out of normal staging.
+
+## 15. Review a single commit
+
+Use `git show <commit>` to inspect the files and patch introduced by one commit.
