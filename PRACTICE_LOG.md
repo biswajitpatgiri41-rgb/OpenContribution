@@ -13,3 +13,7 @@ The staging area is the proposed snapshot for the next commit. Use `git add <fil
 ## 03. Practice a focused commit
 
 A focused commit groups one related change. Keep the message short and describe the purpose of the change.
+
+## 04. Inspect commit history
+
+Use `git log --oneline --decorate` to review recent commits and their references.
