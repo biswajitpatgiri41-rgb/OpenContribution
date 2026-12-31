@@ -77,3 +77,7 @@ Use `git push -u origin <branch>` to publish a branch and set its upstream track
 ## 19. Open a pull request
 
 A pull request proposes merging one branch into another and provides a place for review and discussion.
+
+## 20. Keep commits understandable
+
+Prefer small, reviewable commits with clear messages so future contributors can understand the project's history.
