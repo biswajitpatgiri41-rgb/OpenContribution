@@ -29,3 +29,7 @@ Use `git switch -c feature/example` to create and move to a new branch without c
 ## 07. Switch between branches
 
 Use `git switch main` to return to the main branch after checking that local changes are safe.
+
+## 08. Understand branch divergence
+
+Branches can point to different commits. Compare them with `git log main..feature/example --oneline`.
