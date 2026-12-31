@@ -61,3 +61,7 @@ Add patterns such as `__pycache__/` and `.venv/` to `.gitignore` to keep generat
 ## 15. Review a single commit
 
 Use `git show <commit>` to inspect the files and patch introduced by one commit.
+
+## 16. Use remote tracking
+
+Use `git remote -v` to inspect configured remotes and `git fetch origin` to retrieve remote references.
