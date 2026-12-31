@@ -17,3 +17,7 @@ A focused commit groups one related change. Keep the message short and describe 
 ## 04. Inspect commit history
 
 Use `git log --oneline --decorate` to review recent commits and their references.
+
+## 05. Compare file changes
+
+Use `git diff` for unstaged changes and `git diff --staged` for changes prepared for commit.
