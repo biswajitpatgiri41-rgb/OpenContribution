@@ -25,3 +25,7 @@ Use `git diff` for unstaged changes and `git diff --staged` for changes prepared
 ## 06. Create a feature branch
 
 Use `git switch -c feature/example` to create and move to a new branch without changing the main branch.
+
+## 07. Switch between branches
+
+Use `git switch main` to return to the main branch after checking that local changes are safe.
