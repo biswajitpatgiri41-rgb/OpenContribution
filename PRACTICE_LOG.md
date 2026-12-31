@@ -49,3 +49,7 @@ Use `git restore <file>` to discard unstaged edits to a tracked file. Check the 
 ## 12. Unstage a file safely
 
 Use `git restore --staged <file>` to remove a file from the staging area while keeping its working-tree edits.
+
+## 13. Rename a tracked file
+
+Use `git mv old-name new-name` so the rename is recorded as a filesystem change for the next commit.
