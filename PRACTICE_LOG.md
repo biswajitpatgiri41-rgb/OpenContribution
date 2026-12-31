@@ -69,3 +69,7 @@ Use `git remote -v` to inspect configured remotes and `git fetch origin` to retr
 ## 17. Synchronize with the remote
 
 Use `git pull --ff-only` when a fast-forward update is possible and you want to avoid an accidental merge commit.
+
+## 18. Publish local commits
+
+Use `git push -u origin <branch>` to publish a branch and set its upstream tracking reference.
