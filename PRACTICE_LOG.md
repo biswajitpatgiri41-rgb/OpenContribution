@@ -45,3 +45,7 @@ A merge conflict occurs when Git cannot automatically combine competing edits. R
 ## 11. Undo an unstaged edit
 
 Use `git restore <file>` to discard unstaged edits to a tracked file. Check the diff before doing this.
+
+## 12. Unstage a file safely
+
+Use `git restore --staged <file>` to remove a file from the staging area while keeping its working-tree edits.
