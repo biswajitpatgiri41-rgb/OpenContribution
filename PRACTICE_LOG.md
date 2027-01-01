@@ -166,3 +166,7 @@ Use `git config user.name` and `git config user.email` to inspect the identity r
 ## 41. Use a dry-run push
 
 Run `git push --dry-run` to preview whether Git can push the current branch without updating the remote.
+
+## 42. Set the default initial branch
+
+Use `git config --global init.defaultBranch main` so newly initialized repositories start with the `main` branch name.
