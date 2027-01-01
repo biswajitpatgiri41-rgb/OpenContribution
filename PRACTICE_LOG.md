@@ -126,3 +126,7 @@ Use `git fetch origin feature/example` to retrieve a specific remote branch with
 ## 31. Track a remote branch
 
 Use `git switch --track origin/feature/example` to create a local branch that tracks the remote branch.
+
+## 32. Delete a merged local branch
+
+After confirming a branch is merged, use `git branch -d feature/example` to remove its local reference.
