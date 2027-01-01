@@ -110,3 +110,7 @@ Use `git commit --amend` to correct the latest local commit; avoid amending comm
 ## 27. Tag a release
 
 Use `git tag -a v1.0.0 -m "First stable release"` to create an annotated tag for a milestone.
+
+## 28. List and publish tags
+
+Run `git tag --list` to inspect tags and `git push origin v1.0.0` to publish a selected tag.
