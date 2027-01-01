@@ -190,3 +190,7 @@ If a file is already tracked, use `git rm --cached path/to/file` after adding an
 ## 47. Create a clean patch
 
 Use `git diff > review.patch` to save unstaged changes as a patch that can be reviewed or shared.
+
+## 48. Apply a patch
+
+Use `git apply review.patch` to apply a patch to the working tree, then inspect the result with `git diff`.
