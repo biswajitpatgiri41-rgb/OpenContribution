@@ -138,3 +138,7 @@ After confirming the branch is no longer needed by collaborators, use `git push 
 ## 34. Find a commit by message
 
 Use `git log --grep="keyword" --oneline` to search commit messages for a topic or change.
+
+## 35. Find who changed a line
+
+Use `git blame -L 10,20 path/to/file` to inspect the commit and author associated with a range of lines.
