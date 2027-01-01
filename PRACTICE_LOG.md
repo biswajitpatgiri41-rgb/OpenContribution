@@ -130,3 +130,7 @@ Use `git switch --track origin/feature/example` to create a local branch that tr
 ## 32. Delete a merged local branch
 
 After confirming a branch is merged, use `git branch -d feature/example` to remove its local reference.
+
+## 33. Delete a remote branch
+
+After confirming the branch is no longer needed by collaborators, use `git push origin --delete feature/example`.
