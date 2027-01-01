@@ -102,3 +102,7 @@ Use `git cherry-pick <commit>` to apply one existing commit onto the current bra
 ## 25. Revert a published change
 
 Use `git revert <commit>` to create a new commit that reverses an earlier change without rewriting shared history.
+
+## 26. Amend the latest commit
+
+Use `git commit --amend` to correct the latest local commit; avoid amending commits that others may already have based work on.
