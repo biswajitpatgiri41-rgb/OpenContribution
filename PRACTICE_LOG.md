@@ -134,3 +134,7 @@ After confirming a branch is merged, use `git branch -d feature/example` to remo
 ## 33. Delete a remote branch
 
 After confirming the branch is no longer needed by collaborators, use `git push origin --delete feature/example`.
+
+## 34. Find a commit by message
+
+Use `git log --grep="keyword" --oneline` to search commit messages for a topic or change.
