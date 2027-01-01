@@ -186,3 +186,7 @@ Add a specific generated path to `.gitignore`, then run `git check-ignore -v pat
 ## 46. Untrack a generated file
 
 If a file is already tracked, use `git rm --cached path/to/file` after adding an appropriate ignore rule; this keeps the local copy.
+
+## 47. Create a clean patch
+
+Use `git diff > review.patch` to save unstaged changes as a patch that can be reviewed or shared.
