@@ -142,3 +142,7 @@ Use `git log --grep="keyword" --oneline` to search commit messages for a topic o
 ## 35. Find who changed a line
 
 Use `git blame -L 10,20 path/to/file` to inspect the commit and author associated with a range of lines.
+
+## 36. Inspect file history
+
+Use `git log --follow -- path/to/file` to review a file's history, including many rename cases.
