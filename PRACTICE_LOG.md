@@ -81,3 +81,8 @@ A pull request proposes merging one branch into another and provides a place for
 ## 20. Keep commits understandable
 
 Prefer small, reviewable commits with clear messages so future contributors can understand the project's history.
+
+
+## 21. Use git stash
+
+Use `git stash push -m "work in progress"` to temporarily save tracked working-tree changes before switching tasks.
