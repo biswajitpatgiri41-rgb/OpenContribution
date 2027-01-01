@@ -194,3 +194,7 @@ Use `git diff > review.patch` to save unstaged changes as a patch that can be re
 ## 48. Apply a patch
 
 Use `git apply review.patch` to apply a patch to the working tree, then inspect the result with `git diff`.
+
+## 49. Summarize repository changes
+
+Use `git diff --stat` to get a concise summary of changed files and line counts.
