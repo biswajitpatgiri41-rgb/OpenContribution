@@ -146,3 +146,7 @@ Use `git blame -L 10,20 path/to/file` to inspect the commit and author associate
 ## 36. Inspect file history
 
 Use `git log --follow -- path/to/file` to review a file's history, including many rename cases.
+
+## 37. Check whitespace errors
+
+Run `git diff --check` before committing to find trailing whitespace and conflict-marker issues.
