@@ -158,3 +158,7 @@ Run `git push --dry-run` to preview whether Git can push the current branch with
 ## 39. Set the default initial branch
 
 Use `git config --global init.defaultBranch main` so newly initialized repositories start with the `main` branch name.
+
+## 40. Configure commit identity
+
+Use `git config user.name` and `git config user.email` to inspect the identity recorded in commits for the current repository.
