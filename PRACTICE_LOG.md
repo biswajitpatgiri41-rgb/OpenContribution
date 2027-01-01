@@ -150,3 +150,7 @@ Use `git log --follow -- path/to/file` to review a file's history, including man
 ## 37. Check whitespace errors
 
 Run `git diff --check` before committing to find trailing whitespace and conflict-marker issues.
+
+## 38. Use a dry-run push
+
+Run `git push --dry-run` to preview whether Git can push the current branch without updating the remote.
