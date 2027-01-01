@@ -198,3 +198,7 @@ Use `git apply review.patch` to apply a patch to the working tree, then inspect 
 ## 49. Summarize repository changes
 
 Use `git diff --stat` to get a concise summary of changed files and line counts.
+
+## 50. Validate before pushing
+
+Run tests, inspect `git status`, and review `git diff --staged` before pushing a change to a shared repository.
