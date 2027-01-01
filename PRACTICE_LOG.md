@@ -118,3 +118,7 @@ Run `git tag --list` to inspect tags and `git push origin v1.0.0` to publish a s
 ## 29. Check repository remotes
 
 Use `git remote get-url origin` to inspect the fetch URL and `git remote get-url --push origin` to inspect the push URL.
+
+## 30. Fetch one branch
+
+Use `git fetch origin feature/example` to retrieve a specific remote branch without merging it into the current branch.
