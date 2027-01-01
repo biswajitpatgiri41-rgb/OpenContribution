@@ -90,3 +90,7 @@ Use `git stash push -m "work in progress"` to temporarily save tracked working-t
 ## 22. Inspect stashed work
 
 Run `git stash list` to see saved work and `git stash show -p stash@{0}` to inspect a stash before applying it.
+
+## 23. Apply a stash safely
+
+Use `git stash apply` to restore saved changes while keeping the stash available; use `git stash pop` only when ready to remove it.
