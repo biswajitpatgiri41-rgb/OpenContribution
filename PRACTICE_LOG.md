@@ -182,3 +182,7 @@ Run `git config --list --show-origin` to see active settings and the files from 
 ## 45. Use a path-specific ignore rule
 
 Add a specific generated path to `.gitignore`, then run `git check-ignore -v path/to/file` to see which rule matches.
+
+## 46. Untrack a generated file
+
+If a file is already tracked, use `git rm --cached path/to/file` after adding an appropriate ignore rule; this keeps the local copy.
