@@ -98,3 +98,7 @@ Use `git stash apply` to restore saved changes while keeping the stash available
 ## 24. Cherry-pick a commit
 
 Use `git cherry-pick <commit>` to apply one existing commit onto the current branch after checking its context.
+
+## 25. Revert a published change
+
+Use `git revert <commit>` to create a new commit that reverses an earlier change without rewriting shared history.
