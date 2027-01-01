@@ -114,3 +114,7 @@ Use `git tag -a v1.0.0 -m "First stable release"` to create an annotated tag for
 ## 28. List and publish tags
 
 Run `git tag --list` to inspect tags and `git push origin v1.0.0` to publish a selected tag.
+
+## 29. Check repository remotes
+
+Use `git remote get-url origin` to inspect the fetch URL and `git remote get-url --push origin` to inspect the push URL.
