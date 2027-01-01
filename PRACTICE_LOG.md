@@ -122,3 +122,7 @@ Use `git remote get-url origin` to inspect the fetch URL and `git remote get-url
 ## 30. Fetch one branch
 
 Use `git fetch origin feature/example` to retrieve a specific remote branch without merging it into the current branch.
+
+## 31. Track a remote branch
+
+Use `git switch --track origin/feature/example` to create a local branch that tracks the remote branch.
