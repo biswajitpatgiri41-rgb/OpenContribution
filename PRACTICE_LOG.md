@@ -174,3 +174,7 @@ Use `git config --global init.defaultBranch main` so newly initialized repositor
 ## 43. Configure commit identity
 
 Use `git config user.name` and `git config user.email` to inspect the identity recorded in commits for the current repository.
+
+## 44. Inspect Git configuration
+
+Run `git config --list --show-origin` to see active settings and the files from which they are loaded.
