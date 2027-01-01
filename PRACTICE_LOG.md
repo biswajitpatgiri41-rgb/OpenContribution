@@ -154,3 +154,7 @@ Run `git diff --check` before committing to find trailing whitespace and conflic
 ## 38. Use a dry-run push
 
 Run `git push --dry-run` to preview whether Git can push the current branch without updating the remote.
+
+## 39. Set the default initial branch
+
+Use `git config --global init.defaultBranch main` so newly initialized repositories start with the `main` branch name.
