@@ -106,3 +106,7 @@ Use `git revert <commit>` to create a new commit that reverses an earlier change
 ## 26. Amend the latest commit
 
 Use `git commit --amend` to correct the latest local commit; avoid amending commits that others may already have based work on.
+
+## 27. Tag a release
+
+Use `git tag -a v1.0.0 -m "First stable release"` to create an annotated tag for a milestone.
