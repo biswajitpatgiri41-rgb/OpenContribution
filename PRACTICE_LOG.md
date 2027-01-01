@@ -94,3 +94,7 @@ Run `git stash list` to see saved work and `git stash show -p stash@{0}` to insp
 ## 23. Apply a stash safely
 
 Use `git stash apply` to restore saved changes while keeping the stash available; use `git stash pop` only when ready to remove it.
+
+## 24. Cherry-pick a commit
+
+Use `git cherry-pick <commit>` to apply one existing commit onto the current branch after checking its context.
