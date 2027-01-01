@@ -86,3 +86,7 @@ Prefer small, reviewable commits with clear messages so future contributors can 
 ## 21. Use git stash
 
 Use `git stash push -m "work in progress"` to temporarily save tracked working-tree changes before switching tasks.
+
+## 22. Inspect stashed work
+
+Run `git stash list` to see saved work and `git stash show -p stash@{0}` to inspect a stash before applying it.
