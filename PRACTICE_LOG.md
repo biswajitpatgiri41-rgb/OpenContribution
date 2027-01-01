@@ -178,3 +178,7 @@ Use `git config user.name` and `git config user.email` to inspect the identity r
 ## 44. Inspect Git configuration
 
 Run `git config --list --show-origin` to see active settings and the files from which they are loaded.
+
+## 45. Use a path-specific ignore rule
+
+Add a specific generated path to `.gitignore`, then run `git check-ignore -v path/to/file` to see which rule matches.
