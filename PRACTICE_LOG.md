@@ -282,3 +282,7 @@ Run `git worktree list` to see all linked working directories and the branch or 
 ## 70. Review submodule state
 
 Run `git submodule status` to inspect the recorded commit for each submodule and identify uninitialized or mismatched checkouts.
+
+## 71. Initialize submodules recursively
+
+Use `git submodule update --init --recursive` after cloning a project that depends on nested submodules.
