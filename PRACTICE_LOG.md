@@ -246,3 +246,7 @@ Use `git status --ignored --short` to inspect ignored files and confirm generate
 ## 61. Compare changes word by word
 
 Use `git diff --word-diff` to make small wording or documentation edits easier to review than a full line-based diff.
+
+## 62. Inspect a commit's changed paths
+
+Run `git show --stat --oneline <commit>` for a compact summary, or `git show --name-only <commit>` to list affected files.
