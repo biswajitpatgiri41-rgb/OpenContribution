@@ -278,3 +278,7 @@ Use `git worktree add ../feature-worktree feature/example` to check out another 
 ## 69. Check worktree locations
 
 Run `git worktree list` to see all linked working directories and the branch or commit checked out in each one.
+
+## 70. Review submodule state
+
+Run `git submodule status` to inspect the recorded commit for each submodule and identify uninitialized or mismatched checkouts.
