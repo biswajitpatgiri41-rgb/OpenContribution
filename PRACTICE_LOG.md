@@ -298,3 +298,7 @@ Run `git show --no-patch --decorate v1.1.0` to confirm which commit a tag identi
 ## 74. Merge while preserving branch context
 
 Use `git merge --no-ff feature/example` when a merge commit is useful to preserve the fact that a feature branch was integrated.
+
+## 75. Preview an interactive rebase
+
+Use `git rebase -i HEAD~3` to review and reorganize a few local commits; avoid rewriting commits already shared with collaborators.
