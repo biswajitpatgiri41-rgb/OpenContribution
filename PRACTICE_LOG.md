@@ -210,3 +210,7 @@ Use `git show <commit>:path/to/file` to read a file exactly as it existed in a s
 ## 52. Restore a file from a known commit
 
 Use `git restore --source=<commit> -- path/to/file` to restore one path from a known revision, then review the resulting diff before staging.
+
+## 53. Undo the latest local commit but keep changes staged
+
+Use `git reset --soft HEAD~1` only for a commit that has not been shared; it moves HEAD while preserving the index and working tree.
