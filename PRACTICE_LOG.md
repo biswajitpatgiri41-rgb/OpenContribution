@@ -266,3 +266,7 @@ Use `git remote rename origin upstream` when changing the name of a configured r
 ## 66. Inspect branches already merged
 
 Run `git branch --merged main` to identify local branches whose changes are reachable from `main`; verify before deleting any branch.
+
+## 67. Preview untracked-file cleanup
+
+Run `git clean -n` to preview which untracked files would be removed. Review the list before considering the actual cleanup command.
