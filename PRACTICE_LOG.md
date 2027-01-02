@@ -218,3 +218,7 @@ Use `git reset --soft HEAD~1` only for a commit that has not been shared; it mov
 ## 54. Uncommit while keeping edits unstaged
 
 Use `git reset --mixed HEAD~1` on local, unpublished history to remove the latest commit while retaining its file changes in the working tree.
+
+## 55. Understand hard reset risks
+
+`git reset --hard <commit>` moves the branch and discards tracked working-tree changes. Check `git status` and save needed work before using it.
