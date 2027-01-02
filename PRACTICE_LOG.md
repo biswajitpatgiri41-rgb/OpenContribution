@@ -306,3 +306,7 @@ Use `git rebase -i HEAD~3` to review and reorganize a few local commits; avoid r
 ## 76. Abort a conflicted rebase
 
 If a rebase becomes unsafe or confusing, run `git rebase --abort` to return to the pre-rebase branch state.
+
+## 77. Continue a resolved rebase
+
+After resolving conflicts and staging the corrected files, run `git rebase --continue` to proceed with the rebase.
