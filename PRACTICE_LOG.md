@@ -274,3 +274,7 @@ Run `git clean -n` to preview which untracked files would be removed. Review the
 ## 68. Understand Git worktrees
 
 Use `git worktree add ../feature-worktree feature/example` to check out another branch in a separate directory without switching the current working tree.
+
+## 69. Check worktree locations
+
+Run `git worktree list` to see all linked working directories and the branch or commit checked out in each one.
