@@ -262,3 +262,7 @@ Run `git fetch --prune origin` to remove remote-tracking references for branches
 ## 65. Rename a remote
 
 Use `git remote rename origin upstream` when changing the name of a configured remote, then verify it with `git remote -v`.
+
+## 66. Inspect branches already merged
+
+Run `git branch --merged main` to identify local branches whose changes are reachable from `main`; verify before deleting any branch.
