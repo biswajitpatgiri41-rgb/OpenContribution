@@ -222,3 +222,7 @@ Use `git reset --mixed HEAD~1` on local, unpublished history to remove the lates
 ## 55. Understand hard reset risks
 
 `git reset --hard <commit>` moves the branch and discards tracked working-tree changes. Check `git status` and save needed work before using it.
+
+## 56. Recover a moved branch with reflog
+
+Run `git reflog` to inspect recent local HEAD movements, then use a recorded commit ID to recover work that is no longer on the current branch.
