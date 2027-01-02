@@ -230,3 +230,7 @@ Run `git reflog` to inspect recent local HEAD movements, then use a recorded com
 ## 57. Locate a regression with bisect
 
 Use `git bisect start`, mark a known-bad and known-good commit, test each suggested revision, and finish with `git bisect reset`.
+
+## 58. Search tracked source files
+
+Use `git grep "search-term"` to search tracked files at the current revision; add a path to narrow the search.
