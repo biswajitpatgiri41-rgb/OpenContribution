@@ -290,3 +290,7 @@ Use `git submodule update --init --recursive` after cloning a project that depen
 ## 72. Create an annotated release tag
 
 Use `git tag -a v1.1.0 -m "Release 1.1.0"` to attach a descriptive release marker to the current commit.
+
+## 73. Verify a tag target
+
+Run `git show --no-patch --decorate v1.1.0` to confirm which commit a tag identifies before publishing it.
