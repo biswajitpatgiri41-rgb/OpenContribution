@@ -318,3 +318,7 @@ Use `git log --show-signature -1` to inspect signature information for the lates
 ## 79. Validate repository object integrity
 
 Run `git fsck --full` to check repository object connectivity and integrity; investigate reported problems before attempting repairs.
+
+## 80. Inspect history as a graph
+
+Use `git log --graph --oneline --decorate --all` to visualize branch relationships and understand how commits connect.
