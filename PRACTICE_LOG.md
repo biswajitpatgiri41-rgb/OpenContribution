@@ -310,3 +310,7 @@ If a rebase becomes unsafe or confusing, run `git rebase --abort` to return to t
 ## 77. Continue a resolved rebase
 
 After resolving conflicts and staging the corrected files, run `git rebase --continue` to proceed with the rebase.
+
+## 78. Check commit signatures
+
+Use `git log --show-signature -1` to inspect signature information for the latest commit when commit signing is configured.
