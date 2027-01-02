@@ -302,3 +302,7 @@ Use `git merge --no-ff feature/example` when a merge commit is useful to preserv
 ## 75. Preview an interactive rebase
 
 Use `git rebase -i HEAD~3` to review and reorganize a few local commits; avoid rewriting commits already shared with collaborators.
+
+## 76. Abort a conflicted rebase
+
+If a rebase becomes unsafe or confusing, run `git rebase --abort` to return to the pre-rebase branch state.
