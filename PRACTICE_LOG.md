@@ -270,3 +270,7 @@ Run `git branch --merged main` to identify local branches whose changes are reac
 ## 67. Preview untracked-file cleanup
 
 Run `git clean -n` to preview which untracked files would be removed. Review the list before considering the actual cleanup command.
+
+## 68. Understand Git worktrees
+
+Use `git worktree add ../feature-worktree feature/example` to check out another branch in a separate directory without switching the current working tree.
