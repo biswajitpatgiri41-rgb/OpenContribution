@@ -254,3 +254,7 @@ Run `git show --stat --oneline <commit>` for a compact summary, or `git show --n
 ## 63. Create and use a Git alias
 
 Set a local shortcut with `git config alias.lg "log --oneline --graph --decorate --all"`, then run `git lg` to inspect branch history.
+
+## 64. Prune stale remote-tracking branches
+
+Run `git fetch --prune origin` to remove remote-tracking references for branches that no longer exist on the remote.
