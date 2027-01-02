@@ -250,3 +250,7 @@ Use `git diff --word-diff` to make small wording or documentation edits easier t
 ## 62. Inspect a commit's changed paths
 
 Run `git show --stat --oneline <commit>` for a compact summary, or `git show --name-only <commit>` to list affected files.
+
+## 63. Create and use a Git alias
+
+Set a local shortcut with `git config alias.lg "log --oneline --graph --decorate --all"`, then run `git lg` to inspect branch history.
