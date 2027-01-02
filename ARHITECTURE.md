@@ -1,13 +1,5 @@
-System Architecture
+# Legacy Architecture Note
 
-## Remote Development
+This file is retained under its original, misspelled filename so existing links do not break.
 
-This section was added directly through GitHub.
-
-
-## Local Development
-
-This section was created using VS Code.
-
-## commit 1 Date : 17-12-2026
-    - Today's first commit. Commit 1
+The canonical repository architecture and directory guide is maintained in [ARCHITECTURE.md](ARCHITECTURE.md). Please add new architecture documentation there rather than extending this legacy note.
