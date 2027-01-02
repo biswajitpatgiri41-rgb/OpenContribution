@@ -314,3 +314,7 @@ After resolving conflicts and staging the corrected files, run `git rebase --con
 ## 78. Check commit signatures
 
 Use `git log --show-signature -1` to inspect signature information for the latest commit when commit signing is configured.
+
+## 79. Validate repository object integrity
+
+Run `git fsck --full` to check repository object connectivity and integrity; investigate reported problems before attempting repairs.
