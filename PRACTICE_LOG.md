@@ -258,3 +258,7 @@ Set a local shortcut with `git config alias.lg "log --oneline --graph --decorate
 ## 64. Prune stale remote-tracking branches
 
 Run `git fetch --prune origin` to remove remote-tracking references for branches that no longer exist on the remote.
+
+## 65. Rename a remote
+
+Use `git remote rename origin upstream` when changing the name of a configured remote, then verify it with `git remote -v`.
