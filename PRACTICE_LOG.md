@@ -286,3 +286,7 @@ Run `git submodule status` to inspect the recorded commit for each submodule and
 ## 71. Initialize submodules recursively
 
 Use `git submodule update --init --recursive` after cloning a project that depends on nested submodules.
+
+## 72. Create an annotated release tag
+
+Use `git tag -a v1.1.0 -m "Release 1.1.0"` to attach a descriptive release marker to the current commit.
