@@ -238,3 +238,7 @@ Use `git grep "search-term"` to search tracked files at the current revision; ad
 ## 59. List files tracked by Git
 
 Run `git ls-files` to list tracked paths and `git ls-files --stage` to inspect their index entries.
+
+## 60. Preview ignored paths
+
+Use `git status --ignored --short` to inspect ignored files and confirm generated artifacts are excluded as intended.
