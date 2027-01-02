@@ -234,3 +234,7 @@ Use `git bisect start`, mark a known-bad and known-good commit, test each sugges
 ## 58. Search tracked source files
 
 Use `git grep "search-term"` to search tracked files at the current revision; add a path to narrow the search.
+
+## 59. List files tracked by Git
+
+Run `git ls-files` to list tracked paths and `git ls-files --stage` to inspect their index entries.
