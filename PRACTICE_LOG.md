@@ -202,3 +202,7 @@ Use `git diff --stat` to get a concise summary of changed files and line counts.
 ## 50. Validate before pushing
 
 Run tests, inspect `git status`, and review `git diff --staged` before pushing a change to a shared repository.
+
+## 51. Inspect a file from another commit
+
+Use `git show <commit>:path/to/file` to read a file exactly as it existed in a selected commit without checking it out.
