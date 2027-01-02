@@ -214,3 +214,7 @@ Use `git restore --source=<commit> -- path/to/file` to restore one path from a k
 ## 53. Undo the latest local commit but keep changes staged
 
 Use `git reset --soft HEAD~1` only for a commit that has not been shared; it moves HEAD while preserving the index and working tree.
+
+## 54. Uncommit while keeping edits unstaged
+
+Use `git reset --mixed HEAD~1` on local, unpublished history to remove the latest commit while retaining its file changes in the working tree.
