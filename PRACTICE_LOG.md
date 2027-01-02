@@ -242,3 +242,7 @@ Run `git ls-files` to list tracked paths and `git ls-files --stage` to inspect t
 ## 60. Preview ignored paths
 
 Use `git status --ignored --short` to inspect ignored files and confirm generated artifacts are excluded as intended.
+
+## 61. Compare changes word by word
+
+Use `git diff --word-diff` to make small wording or documentation edits easier to review than a full line-based diff.
