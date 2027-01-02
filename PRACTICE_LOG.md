@@ -226,3 +226,7 @@ Use `git reset --mixed HEAD~1` on local, unpublished history to remove the lates
 ## 56. Recover a moved branch with reflog
 
 Run `git reflog` to inspect recent local HEAD movements, then use a recorded commit ID to recover work that is no longer on the current branch.
+
+## 57. Locate a regression with bisect
+
+Use `git bisect start`, mark a known-bad and known-good commit, test each suggested revision, and finish with `git bisect reset`.
